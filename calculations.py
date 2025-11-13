@@ -1,0 +1,9 @@
+number4=1
+number5=2
+print(number4+number5)
+number8=5
+number9=7
+print(number8+number9)
+print(number8*number9)
+print(number8-number9)
+print(number8/number9)
